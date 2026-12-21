@@ -1,0 +1,9 @@
+[
+  {"slug": "bellhaven-of-maplewood", "name": "Bellhaven of Maplewood", "street": "210 Orchard Lane", "city": "Maplewood", "state": "OH", "zip": "44280", "care_offerings": ["Assisted Living"], "administrator": "Nadia Duval", "phone": "(614) 250-9447", "url": "https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-maplewood"},
+  {"slug": "bellhaven-of-wooster", "name": "Bellhaven of Wooster", "street": "1450 Beall Avenue", "city": "Wooster", "state": "OH", "zip": "44691", "care_offerings": ["Short-Term Rehabilitation & Nursing"], "administrator": "", "phone": "(330) 555-0111", "url": ""},
+  {"slug": "bellhaven-of-saline", "name": "Bellhaven of Saline", "street": "620 Woodland Drive", "city": "Saline", "state": "MI", "zip": "48176", "care_offerings": ["Short-Term Rehabilitation & Nursing"], "administrator": "", "phone": "(734) 555-0122", "url": ""},
+  {"slug": "bellhaven-of-goshen", "name": "Bellhaven of Goshen", "street": "900 College Avenue", "city": "Goshen", "state": "IN", "zip": "46526", "care_offerings": ["Assisted Living"], "administrator": "", "phone": "(574) 555-0133", "url": ""},
+  {"slug": "bellhaven-of-chesterton", "name": "Bellhaven of Chesterton", "street": "1250 NW Franklin Street", "city": "Chesterton", "state": "IN", "zip": "46304", "care_offerings": ["Short-Term Rehabilitation & Nursing"], "administrator": "Karen Reyes", "phone": "(216) 551-3978", "url": ""},
+  {"slug": "bellhaven-meadows-of-findlay", "name": "Bellhaven Meadows of Findlay", "street": "1800 N Blanchard St", "city": "Findlay", "state": "OH", "zip": "45840", "care_offerings": ["Assisted Living", "Memory Support"], "administrator": "Sam Pruitt", "phone": "(231) 533-2969", "url": ""},
+  {"slug": "amberly-manor", "name": "Amberly Manor", "street": "4390 Darrow Rd", "city": "Hudson", "state": "OH", "zip": "44236", "care_offerings": ["Assisted Living"], "administrator": "Tom Trent", "phone": "(330) 228-4392", "url": ""}
+]
