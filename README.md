@@ -1,12 +1,11 @@
 # Bellhaven CRM Reconciliation
 
-Keeps the CRM's picture of which parent company owns each Bellhaven
-Senior Living facility accurate by reconciling the public website against
-the CRM sandbox, with a human approving every change before it is written.
+Checks the Bellhaven Senior Living website against the CRM sandbox and
+proposes fixes for anything that does not match. Nothing changes in the
+CRM until a proposal is approved in the review queue.
 
-Pipeline: **scrape → match/classify → review queue → approve → API write.**
-Python 3 standard library only - nothing to install, no LLM calls in the
-pipeline.
+Steps: **scrape → match → review → approve → write through the API.**
+Python 3 standard library only, so there is nothing to install.
 
 ## Run it (real sandbox)
 
@@ -20,11 +19,10 @@ python3 run.py review     # open http://127.0.0.1:8765, approve/reject
 python3 run.py status     # what was applied/rejected
 ```
 
-Use `python3 run.py review --dry-run` to rehearse approvals against the
-real queue while writing nothing and saving no decision, so rehearsal
-cannot consume the live queue. Re-running `propose` is safe: decided
-items are never re-proposed, and accounts already marked as duplicates or
-CHOW-linked are ignored by the matcher.
+Use `python3 run.py review --dry-run` to practise on the real queue
+without writing anything or saving a decision. Running `propose` again
+is safe: decided items do not come back, and accounts already marked as
+duplicates or CHOW-linked are skipped.
 
 ## Run the no-token demo
 
@@ -75,17 +73,17 @@ and the newest community is linked only from the homepage (directory lists
 If a facility must move to a different parent:
 
 - **Revenue history AND outstanding AR > 0:** the old account is left
-  exactly as-is. A new account is created under Bellhaven, then
+  as it is. A new account is created under Bellhaven, then
   `chow_current_account` on the old account is set to the new account's ID
   (the only field written on the old account).
 - **Otherwise:** the existing account is re-parented directly.
 
 ## Daily schedule
 
-`.github/workflows/daily.yml` (and `cron.example`) run `propose` daily so
-new proposals land in the review queue. Scheduling only *proposes*;
-a human still approves every write. The workflow is not live - it needs
-the token stored as a repo secret to run against a real CRM.
+`.github/workflows/daily.yml` (and `cron.example`) run `propose` once a
+day so new proposals land in the review queue. The schedule only creates
+proposals. Approvals still happen in the review queue. The workflow is
+not live; it needs the token stored as a repo secret first.
 
 ## Layout
 
