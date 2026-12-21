@@ -1,0 +1,3 @@
+# Daily 8:00 AM local: generate fresh proposals for human review.
+# Approvals still happen manually in the review app; cron never writes.
+0 8 * * * cd /path/to/clipboard-assessment && BELLHAVEN_API_TOKEN=... /usr/bin/python3 run.py propose >> data/daily.log 2>&1
