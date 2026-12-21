@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+# Local run state: may contain sandbox account data; decisions stay local
+data/proposals.json
+data/decisions.json
+data/accounts_snapshot.json
+data/report.json
+data/demo_proposals.json
+data/demo_decisions.json
+data/demo_report.json
+data/locations.json
